@@ -1,8 +1,8 @@
 {
   "total": {
-    "matching_ratio": 0.7896776510371726,
-    "matching_funcs": 8824,
-    "matching_bytes": 2533248,
+    "matching_ratio": 0.7896938607560213,
+    "matching_funcs": 8827,
+    "matching_bytes": 2533300,
     "total_funcs": 11011,
     "total_bytes": 3207952
   },
@@ -14,9 +14,9 @@
     "total_bytes": 560428
   },
   "dll": {
-    "matching_ratio": 0.7451566067012046,
-    "matching_funcs": 7076,
-    "matching_bytes": 1972820,
+    "matching_ratio": 0.7451762476940719,
+    "matching_funcs": 7079,
+    "matching_bytes": 1972872,
     "total_funcs": 9263,
     "total_bytes": 2647524,
     "engine": {
@@ -34,9 +34,9 @@
       "total_bytes": 101256
     },
     "projgfx": {
-      "matching_ratio": 0.0,
-      "matching_funcs": 0,
-      "matching_bytes": 0,
+      "matching_ratio": 0.0018153889121631057,
+      "matching_funcs": 3,
+      "matching_bytes": 52,
       "total_funcs": 72,
       "total_bytes": 28644
     },
@@ -49,8 +49,8 @@
     }
   },
   "git": {
-    "commit_hash": "9d21be48e5389b9cc1aeead2359829e4b82d8969",
-    "commit_hash_short": "9d21be4",
-    "commit_timestamp": 1796283195
+    "commit_hash": "4826273a73eb3713ac4d97001e26b07b49c03806",
+    "commit_hash_short": "4826273",
+    "commit_timestamp": 1796675378
   }
 }
